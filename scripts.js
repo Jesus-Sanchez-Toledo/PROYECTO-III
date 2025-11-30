@@ -1,0 +1,1 @@
+console.log("Prototipo cargado correctamente");
